@@ -1,0 +1,13 @@
+{
+  "name": "discord-trending-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node bot/index.js",
+    "dev": "node --watch bot/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.0",
+    "axios": "^1.6.0"
+  }
+}
